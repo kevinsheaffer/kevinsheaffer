@@ -62,6 +62,5 @@ Examples:
 ## Contact
 
 - GitHub: [github.com/kevinsheaffer](https://github.com/kevinsheaffer)
-- LinkedIn: [Add your LinkedIn profile URL here](https://www.linkedin.com/)
+- LinkedIn: [linkedin.com/in/kevin-sheaffer-data-analytics](https://www.linkedin.com/in/kevin-sheaffer-data-analytics/)
 - Email: [kevinbballer@hotmail.com](mailto:kevinbballer@hotmail.com)
-
